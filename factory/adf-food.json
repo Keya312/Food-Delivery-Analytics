@@ -1,0 +1,16 @@
+{
+	"name": "adf-food",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "1673ed7b-4c32-4936-9df1-b98bc0313cc4",
+		"tenantId": "597d0234-60d9-42fb-8090-fd8f4c618a49"
+	}
+}
