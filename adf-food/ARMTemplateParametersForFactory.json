@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-food"
+		},
+		"Ls_adls_food_accountKey": {
+			"value": ""
+		},
+		"Ls_azuresql_food_password": {
+			"value": ""
+		},
+		"Ls_adls_food_properties_typeProperties_url": {
+			"value": "https://stfoodkp.dfs.core.windows.net/"
+		},
+		"Ls_azuresql_food_properties_typeProperties_server": {
+			"value": "sql-food.database.windows.net"
+		},
+		"Ls_azuresql_food_properties_typeProperties_database": {
+			"value": "db_food_analytics"
+		},
+		"Ls_azuresql_food_properties_typeProperties_userName": {
+			"value": "sqladmin"
+		}
+	}
+}
